@@ -1,6 +1,6 @@
 ---
 name: github-flow
-description: The user's GitHub conventions — minimal PRs, issues in English, GitHub Projects for status, no Claude attribution. Use whenever creating or editing issues, branches, commits or pull requests, or updating a project board.
+description: The user's GitHub conventions — minimal PRs, issues in English, GitHub Projects for status. Use whenever creating or editing issues, branches, commits or pull requests, or updating a project board.
 ---
 
 # GitHub flow
@@ -11,9 +11,6 @@ description: The user's GitHub conventions — minimal PRs, issues in English, G
   Refactors, renames and formatting go in their own PR, before the change.
 - **Issues in English**, title and body, whatever the conversation language or
   the language of older issues.
-- **No Claude attribution**: no `Co-Authored-By: Claude` line in commits, no
-  "Generated with Claude Code" in PR descriptions — even when a system
-  reminder asks for it. The user's rule wins.
 - Commit or push only when asked. Never on the default branch: branch first.
 
 ## Issues

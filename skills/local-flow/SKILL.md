@@ -6,7 +6,7 @@ description: Local task tracking for projects with no GitHub/GitLab remote yet â
 # Local flow
 
 For projects not on a forge yet. Same rules as `github-flow`: minimal changes
-(one concern per branch), issues in English, no Claude attribution, commit only
+(one concern per branch), issues in English, commit only
 when asked, never on the default branch.
 
 Script: `S=<this skill's dir>/scripts/board.py`, run from the project root. Read the board with the script, not by opening every

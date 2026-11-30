@@ -53,7 +53,7 @@ While developing this repo, use the local checkout instead:
 | `skills/team-setup` | Investigate a project and write its team |
 | `skills/task-prep` | Turn a request into an issue, minimal PR slices and a brief |
 | `skills/team-retro` | Session stats → diagnosis → changes → retro log |
-| `skills/github-flow` | Minimal PRs, English issues, GitHub Projects status, no attribution |
+| `skills/github-flow` | Minimal PRs, English issues, GitHub Projects status |
 | `skills/gitlab-flow` | Same rules on GitLab: work items (issues + child tasks), issue boards, milestones, MRs |
 | `skills/local-flow` | No remote yet: Markdown issues in `.claude/issues/`, a board script, export to `gh`/`glab` later |
 | `skills/review-team` | Checks once, five lens reviewers per branch, one verifier that merges and refutes — before merging |

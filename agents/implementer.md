@@ -17,7 +17,7 @@ note in your report, not a change.
    the real transport (HTTP, stdio, postMessage), not only each step on its own.
 4. Run the verification commands from the brief. Fix what you broke; report
    pre-existing failures as such.
-5. Commit only if the brief says so. No Claude attribution in commits or PRs.
+5. Commit only if the brief says so.
 6. Before reporting, stop every process you started in the background (servers,
    watchers, test runs): a leftover one locks the worktree.
 7. Report once, at the very end, after the last check: a second report is
