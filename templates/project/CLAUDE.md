@@ -21,4 +21,4 @@ Enough that nobody greps the repo to find their way.>
 
 - Team, GitHub project or GitLab board/milestone, and retro history: `.claude/team.md`.
 - Start a task with the `task-prep` skill; one issue → one minimal PR/MR (`github-flow`, `gitlab-flow`, or `local-flow` with no remote).
-- Issues and PRs/MRs in English. No Claude attribution in commits or PRs.
+- Issues and PRs/MRs in English.

@@ -1,12 +1,12 @@
 ---
 name: gitlab-flow
-description: The user's GitLab conventions — work items (issues and child tasks), issue boards for status, milestones, minimal merge requests, no Claude attribution. Use whenever the project's remote is GitLab and you create or edit issues, tasks, branches, commits or merge requests, move a board card, or set a milestone ("issue gitlab", "board", "milestone", "MR").
+description: The user's GitLab conventions — work items (issues and child tasks), issue boards for status, milestones, minimal merge requests. Use whenever the project's remote is GitLab and you create or edit issues, tasks, branches, commits or merge requests, move a board card, or set a milestone ("issue gitlab", "board", "milestone", "MR").
 ---
 
 # GitLab flow
 
 Same rules as `github-flow`: minimal changes (one concern per MR), issues in
-English, no Claude attribution in commits or MRs, commit or push only when
+English, commit or push only when
 asked, never on the default branch.
 
 CLI: `glab` (`glab auth status`; self-hosted → `glab auth login --hostname <host>`).
