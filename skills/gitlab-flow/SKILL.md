@@ -83,10 +83,10 @@ obvious, ask. Create, edit or close a milestone only when asked.
 ## Merge requests
 
 - Branch: `<iid>-<slug>` (GitLab's own convention).
-- `glab mr create --draft --title "<outcome>" --label "<labels>" --milestone "<title>" --description-file -`
+- `glab mr create --title "<outcome>" --label "<labels>" --milestone "<title>" --description-file -`
   with a body of 2–5 lines (what and why, how verified) ending in `Closes #<iid>`.
-- Move the card to *In Review* when the MR opens; mark ready once CI is green
-  (`glab mr update <n> --ready`). `glab mr diff <n>`, `glab ci status`.
+- Open the MR ready for review, never as a draft. Move the card to *In Review*
+  when the MR opens. `glab mr diff <n>`, `glab ci status`.
 
 Cache project path, Task type id, board id, workflow label names and the
 current milestone in the project's `.claude/team.md`.

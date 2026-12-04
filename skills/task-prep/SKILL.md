@@ -37,7 +37,7 @@ not the whole conversation.
    slices can each get an implementer in its own worktree, in parallel.
 8. **Review before merge**: `review-team` for task branches (one or many),
    `reviewer` alone for a one-file fix.
-9. **Ship** (push → PR → wait for CI → merge). Push and opening the draft PR are
+9. **Ship** (push → PR → wait for CI → merge). Push and opening the PR are
    two commands: run them inline with Bash (~1 k tokens); a subagent for them
    costs ~60 k of context. Waiting for CI is the mechanical loop: workflow code
    or an agent with `model: haiku`, never the session model.
